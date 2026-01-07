@@ -1,0 +1,26 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.env.*
+
+# Conda / venv
+env/
+venv/
+.conda/
+
+# Chroma / Vector DB
+db/
+chroma_db/
+
+# Ollama / models
+.ollama/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding utf8 .gitignore
